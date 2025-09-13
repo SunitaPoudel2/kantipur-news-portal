@@ -1,0 +1,188 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 100;
+  background: #f4f4f4;
+  color: #222;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 10px;
+  padding: 10px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+/* Left News */
+.left-news {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.small-news-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  margin-bottom: 1em;
+}
+
+.small-news {
+  padding: 1em;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  border-left: 4px solid #e74c3c;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.small-news:hover {
+  background-color: #eef6ff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.small-news h4 {
+  margin: 0 0 5px;
+  color: #2c3e50;
+}
+
+.author {
+  font-size: 13px;
+  color: #888;
+}
+
+/* Image container with overlay text inside .small-news */
+.news-image {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.news-image img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+.image-text {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: rgba(0,0,0,0.65);
+  color: white;
+  padding: 5px 10px;
+  font-size: 0.85em;
+  border-radius: 4px;
+}
+
+/* Main News */
+.main-news {
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.main-news img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.main-news h2 {
+  margin: 10px 0;
+  color: #0e0373ff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  background: #0e0373ff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background: #0e0373ff;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #fff;
+  padding: 20px;
+  border-left: 2px solid #bdc3c7;
+  border-radius: 5px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.opinion-title {
+  color: #0e0373ff;
+  border-bottom: 2px solid #0e0373ff;
+  padding-bottom: 5px;
+  margin-bottom: 55px;
+}
+
+.opinion {
+  margin-bottom: 20px;
+}
+
+.opinion h4 {
+  margin: 0 0 5px;
+  color: #2c3e50;
+}
+
+/* Recent Reviews section */
+.recent-reviews {
+  margin-top: 30px;
+}
+
+.recent-reviews h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.review-box {
+  position: relative;
+  display: block;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s;
+}
+
+.review-box:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+.review-box img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+}
+
+.review-text {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  right: 10px;
+  background-color: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 0.85em;
+  border-radius: 4px;
+}
